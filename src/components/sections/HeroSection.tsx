@@ -172,6 +172,7 @@ export default function HeroSection() {
               <li key={item.label}>
                 <Link
                   href={item.href}
+                  prefetch={false}
                   className="inline-flex items-center rounded-lg border border-white/25 bg-slate-950/60 px-3 py-1.5 text-xs font-semibold tracking-wide text-white backdrop-blur-sm transition-colors duration-200 hover:border-sky-300 hover:bg-slate-900/80 hover:text-sky-200"
                 >
                   {item.label}

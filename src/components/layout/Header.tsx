@@ -326,6 +326,7 @@ export default function Header() {
                           <Link
                             key={entry.label}
                             href={entry.href}
+                            prefetch={false}
                             className={`rounded-md px-3 py-2 transition-colors duration-150 hover:bg-[var(--color-surface-strong)] hover:text-[var(--color-primary)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] ${
                               isEntryActive
                                 ? "bg-[var(--color-surface-strong)] font-medium text-[var(--color-primary)]"

@@ -1,10 +1,12 @@
 "use client";
 
+import dynamic from "next/dynamic";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import ContactChannels, { contactItems, handleChannelClick } from "./ContactChannels";
-import ContactForm from "./ContactForm";
 import EnquiryFaqSection from "./EnquiryFaqSection";
+
+const ContactForm = dynamic(() => import("./ContactForm"), { ssr: true });
 import {
   SCHEDULE_CALL_URL,
   getServiceNameFromSlug,

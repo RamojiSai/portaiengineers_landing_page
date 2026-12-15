@@ -224,12 +224,14 @@ export default function Home() {
               </TrackedLink>
               <Link
                 href="/services/"
+                prefetch={false}
                 className="inline-flex min-h-[44px] items-center justify-center rounded-full border border-[var(--color-primary)] px-6 py-2.5 text-sm font-semibold text-[var(--color-primary)] transition-colors duration-300 hover:bg-[var(--color-primary)] hover:text-[var(--color-on-primary)]"
               >
                 Explore All Services &rarr;
               </Link>
               <Link
                 href="/services/engineering-design-outsourcing/"
+                prefetch={false}
                 className="inline-flex min-h-[44px] items-center justify-center rounded-full border border-[var(--color-border)] bg-[var(--color-surface)] px-5 py-2.5 text-sm font-semibold text-[var(--color-text)] transition-colors duration-300 hover:border-[var(--color-primary)] hover:text-[var(--color-primary)]"
               >
                 Engineering Design Outsourcing &rarr;
@@ -251,6 +253,7 @@ export default function Home() {
                   <Link
                     key={service.title}
                     href={service.href}
+                    prefetch={false}
                     className={`group flex h-full min-h-[190px] cursor-pointer flex-col justify-between rounded-2xl border bg-[linear-gradient(135deg,var(--color-primary-soft),var(--color-bg))] p-6 shadow-[0_12px_30px_var(--color-card-shadow)] transition-all duration-300 ease-out hover:-translate-y-1 hover:border-[var(--color-primary)] hover:bg-[color-mix(in_srgb,var(--color-primary)_6%,var(--color-bg))] hover:shadow-[0_22px_44px_var(--color-primary-glow)] ${
                       service.featured
                         ? "border-[color-mix(in_srgb,var(--color-primary)_35%,var(--color-border))]"
@@ -296,6 +299,7 @@ export default function Home() {
                   <Link
                     key={service.title}
                     href={service.href}
+                    prefetch={false}
                     className={`group flex h-full min-h-[190px] cursor-pointer flex-col justify-between rounded-2xl border bg-[linear-gradient(135deg,var(--color-primary-soft),var(--color-bg))] p-6 shadow-[0_12px_30px_var(--color-card-shadow)] transition-all duration-300 ease-out hover:-translate-y-1 hover:border-[var(--color-primary)] hover:bg-[color-mix(in_srgb,var(--color-primary)_6%,var(--color-bg))] hover:shadow-[0_22px_44px_var(--color-primary-glow)] ${
                       service.featured
                         ? "border-[color-mix(in_srgb,var(--color-primary)_35%,var(--color-border))]"
@@ -367,6 +371,7 @@ export default function Home() {
             Additional sectors supported across our engineering and CAD workflows include Refineries, LNG &amp; Gas Processing, Fertilizers, Food &amp; Beverage, Water &amp; Wastewater Treatment, Cement Plants, Steel &amp; Metals, Paints &amp; Coatings, Pulp &amp; Paper, Mining &amp; Minerals, Marine &amp; Offshore, Manufacturing Plants, and Industrial Utilities — supporting projects across India and international industrial markets.{" "}
             <Link
               href="/services/engineering-design-outsourcing/"
+              prefetch={false}
               className="font-semibold text-[var(--color-primary)] hover:underline"
             >
               Explore engineering design outsourcing &rarr;
@@ -427,12 +432,14 @@ export default function Home() {
                 <div className="flex flex-wrap items-center gap-4 pt-1">
                   <Link
                     href="/blogs/iso-9001-2015/"
+                    prefetch={false}
                     className="inline-flex items-center gap-2 text-sm font-semibold text-[var(--color-primary)] hover:underline"
                   >
                     Read ISO 9001:2015 Scope &rarr;
                   </Link>
                   <Link
                     href="/blogs/"
+                    prefetch={false}
                     className="text-sm font-medium text-[var(--color-muted)] transition-colors hover:text-[var(--color-primary)] hover:underline"
                   >
                     Explore Resources &rarr;
@@ -496,6 +503,7 @@ export default function Home() {
                 <div>
                   <Link
                     href="/blogs/startup-certified/"
+                    prefetch={false}
                     className="inline-flex items-center gap-2 text-sm font-semibold text-[var(--color-primary)] hover:underline"
                   >
                     View Recognition Details &rarr;

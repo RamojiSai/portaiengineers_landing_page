@@ -87,6 +87,7 @@ export default function ProvenResultsSection() {
               ) : (
                 <Link
                   href={item.href}
+                  prefetch={false}
                   className="inline-flex items-center gap-1.5 text-sm font-semibold text-[var(--color-primary)] hover:underline"
                 >
                   <span>{item.ctaLabel}</span>
