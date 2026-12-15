@@ -35,6 +35,7 @@ export default function MobileStickyBar() {
       <div className="mx-auto grid max-w-md grid-cols-[1.35fr_1fr_1fr] items-center gap-2 px-3 py-2">
         <Link
           href={quoteHref}
+          prefetch={false}
           onClick={() => trackQuoteCtaClick("mobile_sticky_bar", activeServiceSlug)}
           className="inline-flex min-h-[44px] items-center justify-center rounded-xl bg-[var(--color-primary)] px-3 py-2 text-center text-xs font-semibold text-[var(--color-on-primary)] shadow-xs transition-colors hover:bg-[var(--color-primary-hover)]"
         >

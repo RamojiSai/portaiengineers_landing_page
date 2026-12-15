@@ -1,10 +1,14 @@
 "use client";
 
+import type { ReactNode } from "react";
 import { usePathname } from "next/navigation";
 import GetInTouchSection from "../sections/GetInTouchSection";
-import { WorkPlatformsSection } from "../sections/Wework_on";
 
-export default function GlobalGetInTouch() {
+interface GlobalGetInTouchProps {
+  platformsSlot: ReactNode;
+}
+
+export default function GlobalGetInTouch({ platformsSlot }: GlobalGetInTouchProps) {
   const pathname = usePathname() ?? "";
 
   if (
@@ -17,7 +21,7 @@ export default function GlobalGetInTouch() {
 
   return (
     <>
-      <WorkPlatformsSection />
+      {platformsSlot}
       <GetInTouchSection showForm={pathname === "/"} />
     </>
   );

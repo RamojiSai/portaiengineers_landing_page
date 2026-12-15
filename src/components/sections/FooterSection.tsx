@@ -203,6 +203,7 @@ export default function FooterSection() {
                     <Link
                       key={link.label}
                       href={resolvedHref}
+                      prefetch={false}
                       onClick={() => trackFooterLink(link.trackType, activeServiceSlug)}
                       className="transition-colors duration-300 hover:text-[var(--color-primary)]"
                     >
@@ -239,6 +240,7 @@ export default function FooterSection() {
               <div className="flex flex-col gap-2.5 pt-1">
                 <Link
                   href={quoteHref}
+                  prefetch={false}
                   onClick={() => trackQuoteCtaClick("footer_card", activeServiceSlug)}
                   className="group inline-flex w-full items-center justify-between rounded-xl bg-[var(--color-primary)] px-4 py-2.5 text-xs font-semibold text-[var(--color-on-primary)] transition-opacity hover:opacity-95"
                 >
@@ -315,12 +317,14 @@ export default function FooterSection() {
             <div className="flex flex-wrap items-center gap-3">
               <Link
                 href="/blogs/startup-certified/"
+                prefetch={false}
                 className="rounded-xl border border-[color-mix(in_srgb,var(--color-on-footer)_18%,transparent)] bg-[color-mix(in_srgb,var(--color-on-footer)_6%,transparent)] px-3 py-2 text-[10px] font-semibold uppercase tracking-[0.16em] text-[var(--color-on-footer)] transition-colors hover:border-[var(--color-primary)] hover:text-[#38BDF8]"
               >
                 Startup India · DIPP265006
               </Link>
               <Link
                 href="/blogs/iso-9001-2015/"
+                prefetch={false}
                 className="flex items-center text-xs font-semibold text-[#38BDF8]"
               >
                 <div className="relative flex items-center gap-2.5 rounded-xl border border-[color-mix(in_srgb,var(--color-primary)_45%,transparent)] bg-[color-mix(in_srgb,var(--color-primary)_20%,transparent)] px-3 py-1.5 shadow-[0_18px_40px_var(--color-card-shadow)]">
